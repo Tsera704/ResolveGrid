@@ -1,0 +1,15 @@
+﻿# Build outputs
+target/
+out/
+*.class
+*.jar
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS & Secrets
+.DS_Store
+Thumbs.db
+.env
